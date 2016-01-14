@@ -1,4 +1,4 @@
-**# # Welcome to the RogueLike wiki!**
+** Welcome to the RogueLike wiki!**
 
 Un rogueLike en 2d en el cual tengas que descender con un personaje por el escenario, el objetivo es que no se acabe la vida hasta acabar el nivel.
 El motor va a ser Unity5.
